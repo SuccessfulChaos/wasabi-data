@@ -1,11 +1,11 @@
-Run finished 2026-12-17T03:08:44.773638Z
-Elapsed: 97.3s
+Run finished 2026-12-18T02:02:48.639406Z
+Elapsed: 144.4s
 Tickers requested: 389
 Succeeded: 387
 Not found: 2 ['TCBI', 'ATGE']
 Failed: 0 
-Total bars: 287829
-Latest date in data: 2026-12-16
-CSV size: 19217.5 KB
+Total bars: 287838
+Latest date in data: 2026-12-17
+CSV size: 19224.7 KB
 Names resolved this run: 387
 Names still missing: 0 
